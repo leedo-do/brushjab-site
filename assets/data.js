@@ -150,7 +150,9 @@ const SITE_DATA = {
       },
 
       // ▼▼▼ 10호 작품을 여기에 추가하세요 ▼▼▼
-      artworks: [],
+      artworks: [
+        { image: "images/10ho-001.jpg" },
+      ],
       // ▲▲▲ 여기까지 ▲▲▲
     },
   ],

@@ -577,7 +577,7 @@
       "</button>" +
       '<div class="modal__grid">' +
       '<div class="modal__media' +
-      (wide ? " modal__media--wide" : "") +
+      (group.largeCards ? " modal__media--contain" : wide ? " modal__media--wide" : "") +
       '">' +
       media(art, { accent: accent }) +
       (isArchive || art.sold ? '<span class="modal__sold font-en">SOLD OUT</span>' : "") +
