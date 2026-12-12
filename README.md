@@ -79,6 +79,7 @@ artworks: [
 | 전시 이력, 수상 이력, 활동분야, 작가 사진 | `assets/data.js` → `artist` |
 | 갤러리 이름·설명·기본 가격 | `assets/data.js` → `galleries` |
 | 구매 문의 링크 (숲 채널 주소) | `assets/data.js` → `site.inquiryUrl` |
+| 유튜브 영상 목록, 채널 주소 | `assets/data.js` → `youtube` |
 | 히어로 문구, 문의 안내, 방송시간, SNS 주소 | `index.html` |
 | 색상 | `assets/styles.css` 맨 위 `:root` |
 

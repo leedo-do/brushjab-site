@@ -153,7 +153,7 @@
 
     // 현재 보고 있는 섹션을 메뉴에 표시합니다.
     var links = Array.prototype.slice.call(document.querySelectorAll("[data-nav]"));
-    var sections = ["home", "artist", "gallery", "archive", "contact", "sns"]
+    var sections = ["home", "artist", "gallery", "archive", "youtube", "contact", "sns"]
       .map(function (id) {
         return document.getElementById(id);
       })
@@ -363,6 +363,64 @@
       aw.innerHTML =
         '<div class="reveal reveal--scale">' + archiveCardHtml(listOf(ARCHIVE)) + "</div>";
     }
+  }
+
+  /* ---------- 유튜브 ---------- */
+  function youtubeId(url) {
+    var m = String(url || "").match(/(?:youtu\.be\/|[?&]v=|\/(?:shorts|live|embed)\/)([\w-]{11})/);
+    return m ? m[1] : "";
+  }
+
+  // 영상은 사이트 안에 심지 않고 썸네일을 눌러 YouTube에서 봅니다.
+  // (퍼가기가 꺼진 영상도 그대로 쓸 수 있고, 첫 화면이 가벼워집니다)
+  function renderYoutube() {
+    var yt = DATA.youtube || {};
+    if (yt.channelUrl) {
+      document.querySelectorAll("[data-youtube-channel]").forEach(function (a) {
+        a.setAttribute("href", yt.channelUrl);
+      });
+    }
+    var wrap = $("#youtube-videos");
+    if (!wrap) return;
+
+    var cards = (yt.videos || [])
+      .map(function (v) {
+        var id = youtubeId(v && v.url);
+        if (!id) return "";
+        return (
+          '<div class="reveal reveal--scale">' +
+          '<a class="yt-card" href="https://www.youtube.com/watch?v=' +
+          id +
+          '" target="_blank" rel="noopener noreferrer">' +
+          '<span class="yt-card__thumb">' +
+          '<img src="https://i.ytimg.com/vi/' +
+          id +
+          '/sddefault.jpg" data-fallback="https://i.ytimg.com/vi/' +
+          id +
+          '/hqdefault.jpg" alt="" loading="lazy" decoding="async">' +
+          '<span class="yt-card__play" aria-hidden="true"></span>' +
+          "</span>" +
+          '<span class="yt-card__body">' +
+          '<span class="yt-card__title">' +
+          esc(v.title || "유튜브 영상") +
+          "</span>" +
+          '<span class="yt-card__go">YouTube에서 보기 →</span>' +
+          "</span>" +
+          "</a>" +
+          "</div>"
+        );
+      })
+      .filter(Boolean);
+
+    wrap.className = "yt-videos" + (cards.length > 1 ? " yt-videos--2" : "");
+    wrap.innerHTML = cards.join("");
+
+    // 큰 썸네일이 없는 영상은 YouTube가 120px짜리 회색 그림을 돌려주므로 기본 썸네일로 바꿉니다.
+    wrap.querySelectorAll("img[data-fallback]").forEach(function (img) {
+      img.addEventListener("load", function () {
+        if (img.naturalWidth <= 120 && img.src !== img.dataset.fallback) img.src = img.dataset.fallback;
+      });
+    });
   }
 
   /* ---------- 전체화면 갤러리 ---------- */
@@ -753,6 +811,7 @@
     try {
       renderArtist();
       renderCards();
+      renderYoutube();
       initNav();
       initLinks();
       initReveal();
