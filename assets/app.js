@@ -153,7 +153,7 @@
 
     // 현재 보고 있는 섹션을 메뉴에 표시합니다.
     var links = Array.prototype.slice.call(document.querySelectorAll("[data-nav]"));
-    var sections = ["home", "artist", "gallery", "archive", "youtube", "contact", "sns"]
+    var sections = ["home", "youtube", "artist", "gallery", "archive", "contact", "sns"]
       .map(function (id) {
         return document.getElementById(id);
       })

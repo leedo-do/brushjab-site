@@ -78,10 +78,10 @@
 
           <nav class="nav__links" aria-label="주요 메뉴">
             <a class="nav__link" href="#home" data-nav="home">홈</a>
+            <a class="nav__link" href="#youtube" data-nav="youtube">유튜브</a>
             <a class="nav__link" href="#artist" data-nav="artist">작가소개</a>
             <a class="nav__link" href="#gallery" data-nav="gallery">갤러리</a>
             <a class="nav__link" href="#archive" data-nav="archive">아카이브</a>
-            <a class="nav__link" href="#youtube" data-nav="youtube">유튜브</a>
             <a class="nav__link" href="#contact" data-nav="contact">연락처</a>
             <a class="nav__link" href="#sns" data-nav="sns">SNS</a>
           </nav>
@@ -103,10 +103,10 @@
       <div class="nav__mobile" id="nav-mobile">
         <div class="container">
           <a href="#home" data-nav="home">홈</a>
+          <a href="#youtube" data-nav="youtube">유튜브</a>
           <a href="#artist" data-nav="artist">작가소개</a>
           <a href="#gallery" data-nav="gallery">갤러리</a>
           <a href="#archive" data-nav="archive">아카이브</a>
-          <a href="#youtube" data-nav="youtube">유튜브</a>
           <a href="#contact" data-nav="contact">연락처</a>
           <a href="#sns" data-nav="sns">SNS</a>
         </div>
@@ -133,11 +133,29 @@
           <p class="hero__lead">현대와 전통을 어우르는 신인 온라인 작가</p>
         </div>
 
-        <a class="hero__scroll" href="#artist" aria-label="작가소개로 이동">
+        <a class="hero__scroll" href="#youtube" aria-label="유튜브로 이동">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="m6 9 6 6 6-6" />
           </svg>
         </a>
+      </section>
+
+      <!-- ==================== 유튜브 ==================== -->
+      <!-- 영상 목록은 assets/data.js 의 youtube 항목에서 관리합니다. -->
+      <section class="section section--tinted" id="youtube">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="grad-text">유튜브</h2>
+            <p>
+              그림을 그리며 나누는 이야기를<br />
+              영상으로 만나보세요.
+            </p>
+          </div>
+          <div class="yt-videos" id="youtube-videos"></div>
+          <div class="yt-channel reveal">
+            <a class="sns__link sns__link--yt" data-youtube-channel href="https://www.youtube.com/@%EB%B6%93%EC%9E%BD%EC%9D%B4Reaction" target="_blank" rel="noopener noreferrer">유튜브 채널 바로가기</a>
+          </div>
+        </div>
       </section>
 
       <!-- ==================== 작가소개 ==================== -->
@@ -208,24 +226,6 @@
             </p>
           </div>
           <div class="card-grid card-grid--1" id="archive-cards"></div>
-        </div>
-      </section>
-
-      <!-- ==================== 유튜브 ==================== -->
-      <!-- 영상 목록은 assets/data.js 의 youtube 항목에서 관리합니다. -->
-      <section class="section section--tinted" id="youtube">
-        <div class="container">
-          <div class="section-head reveal">
-            <h2 class="grad-text">유튜브</h2>
-            <p>
-              그림을 그리며 나누는 이야기를<br />
-              영상으로 만나보세요.
-            </p>
-          </div>
-          <div class="yt-videos" id="youtube-videos"></div>
-          <div class="yt-channel reveal">
-            <a class="sns__link sns__link--yt" data-youtube-channel href="https://www.youtube.com/@%EB%B6%93%EC%9E%BD%EC%9D%B4Reaction" target="_blank" rel="noopener noreferrer">유튜브 채널 바로가기</a>
-          </div>
         </div>
       </section>
 
