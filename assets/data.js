@@ -123,7 +123,6 @@ const SITE_DATA = {
         { image: "images/1ho-006.jpg" },
         { image: "images/1ho-005.jpg" },
         { image: "images/1ho-004.jpg" },
-        { image: "images/1ho-003.jpg" },
         { image: "images/1ho-002.jpg" },
         { image: "images/1ho-001.jpg" },
       ],
@@ -259,6 +258,7 @@ const SITE_DATA = {
       { image: "images/archive-078.jpg" },
       { image: "images/archive-079.jpg" },
       { image: "images/archive-080.jpg" },
+      { image: "images/archive-081.jpg" },
     ],
     // ▲▲▲ 여기까지 ▲▲▲
   },
