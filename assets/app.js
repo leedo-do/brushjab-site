@@ -109,6 +109,7 @@
       medium: art.medium || d.medium || "",
       price: art.price != null ? art.price : d.price,
       sold: !!art.sold,
+      contain: !!art.contain,
       soldDate: art.soldDate || "",
       collection: art.collection || d.collection || "",
       description: art.description || "",
@@ -446,7 +447,7 @@
     var wide = art.orientation === "landscape";
     var mediaCls =
       "card__media" +
-      (group.largeCards ? " card__media--3x4 card__media--contain" : wide ? " card__media--wide" : "");
+      (group.largeCards || art.contain ? " card__media--3x4 card__media--contain" : wide ? " card__media--wide" : "");
     return (
       '<button class="card' +
       (accent === "pink" ? " card--pink" : accent === "amber" ? " card--amber" : "") +
@@ -635,7 +636,7 @@
       "</button>" +
       '<div class="modal__grid">' +
       '<div class="modal__media' +
-      (group.largeCards ? " modal__media--contain" : wide ? " modal__media--wide" : "") +
+      (group.largeCards || art.contain ? " modal__media--contain" : wide ? " modal__media--wide" : "") +
       '">' +
       media(art, { accent: accent }) +
       (isArchive || art.sold ? '<span class="modal__sold font-en">SOLD OUT</span>' : "") +

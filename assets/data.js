@@ -129,6 +129,10 @@ const SITE_DATA = {
       // ▲▲▲ 여기까지 ▲▲▲
     },
 
+    // 10호그림 갤러리 — 10호 작품이 모두 판매되어 카드를 숨겨둡니다.
+    // 다시 보이게 하려면 아래 블록 전체를 감싼 /* 와 */ 를 지우고,
+    // index.html 의 작품소개 격자를 card-grid--2로 되돌리세요.
+    /*
     {
       id: "10ho",
       tag: "CANVAS 10",
@@ -149,11 +153,10 @@ const SITE_DATA = {
       },
 
       // ▼▼▼ 10호 작품을 여기에 추가하세요 ▼▼▼
-      artworks: [
-        { image: "images/10ho-001.jpg" },
-      ],
+      artworks: [],
       // ▲▲▲ 여기까지 ▲▲▲
     },
+    */
   ],
 
   /* ---------------------------------------------------------------
@@ -259,6 +262,8 @@ const SITE_DATA = {
       { image: "images/archive-079.jpg" },
       { image: "images/archive-080.jpg" },
       { image: "images/archive-081.jpg" },
+      // 10호 작품. 액자까지 다 보이도록 contain을 켭니다.
+      { image: "images/archive-082.jpg", size: "53X45", contain: true },
     ],
     // ▲▲▲ 여기까지 ▲▲▲
   },
