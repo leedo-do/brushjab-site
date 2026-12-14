@@ -272,8 +272,8 @@ const SITE_DATA = {
     // ▼▼▼ 영상은 { url, title } 한 덩어리씩 추가하세요. 위에 있는 것부터 보입니다 ▼▼▼
     videos: [
       {
-        url: "https://www.youtube.com/watch?v=8zw3dW3MhL8",
-        title: "[다시보기] 그림 그리면서 소소한 이야기 🎨 | 나트랑 추억 그리기 · 힐링 소통",
+        url: "https://www.youtube.com/watch?v=zeexyUtNttA",
+        title: "잠들기 전 우리 같이 수다 떨어요 ♥ 그림 그리며 힐링하는 새벽 소통 LIVE 나트랑 풍경 그리기",
       },
     ],
     // ▲▲▲ 여기까지 ▲▲▲
